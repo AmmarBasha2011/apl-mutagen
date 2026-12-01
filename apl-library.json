@@ -1,0 +1,20 @@
+{
+  "name": "mutagen",
+  "package": "mutagen",
+  "version": "1.0.0",
+  "title": "مكتبة mutagen — وسوم الموسيقى للغة APL",
+  "description": "وسوم الموسيقى. كلمات عربية للغة APL تلف حزمة mutagen.",
+  "entry": "mutagen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mutagen"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mutagen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mutagen"
+}
